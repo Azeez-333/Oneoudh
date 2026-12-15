@@ -160,6 +160,7 @@ export const ShopCatalogue: React.FC<ShopCatalogueProps> = ({
                 <BottleSilhouette
                   fragrance={frag}
                   size="md"
+                  isDark={isDark}
                   className="relative z-10 group-hover:scale-105 group-hover:-translate-y-1 transition-all duration-500"
                 />
 

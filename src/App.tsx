@@ -674,6 +674,7 @@ export const App: React.FC = () => {
                 title="Click to inspect 360° 3D Bottle"
               >
                 <BottleSilhouette
+                  isDark={isDark}
                   fragrance={activeFragrance}
                   size="lg"
                   className="scale-110 group-hover:scale-[1.15] transition-transform duration-500"
@@ -1050,6 +1051,7 @@ export const App: React.FC = () => {
 
                   <div className="my-auto flex items-center justify-center">
                     <BottleSilhouette
+                      isDark={isDark}
                       fragrance={frag}
                       size={isMobile ? 'sm' : 'md'}
                       className="group-hover:scale-105 transition-transform duration-500"
@@ -1526,6 +1528,7 @@ export const App: React.FC = () => {
               className="cursor-pointer group flex flex-col items-center"
             >
               <BottleSilhouette
+                isDark={isDark}
                 fragrance={activeFragrance}
                 size="lg"
                 className="group-hover:scale-105 transition-transform duration-500"
